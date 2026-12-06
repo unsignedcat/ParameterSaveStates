@@ -59,7 +59,7 @@ jobs:
           	"source": "builtin",
           	"applications": [
           		{
-          			"app_key": "i5ucc.parametersavestates",
+          			"app_key": "unsignedcat.parametersavestates",
           			"launch_type": "binary",
           			"binary_path_windows": "./ParameterSaveStates.exe",
           			"is_dashboard_overlay": true,
@@ -88,7 +88,7 @@ jobs:
           [Setup]
           AppName=ParameterSaveStates
           AppVersion=$TAG
-          AppPublisher=i5ucc
+          AppPublisher=unsignedcat
           DefaultDirName={autopf}\ParameterSaveStates
           DefaultGroupName=ParameterSaveStates
           OutputDir=.

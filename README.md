@@ -1,9 +1,7 @@
 # <img width="32" height="32" alt="icon" src="https://github.com/user-attachments/assets/9ba3d647-d44a-4f8c-bc55-66fbd83215fb" />  ParameterSaveStates
 
-[![Github All Releases](https://img.shields.io/github/downloads/i5ucc/ParameterSaveStates/total.svg)](https://github.com/I5UCC/ParameterSaveStates/releases/latest) 
-[![GitHub release (latest by date)](https://img.shields.io/github/downloads/i5ucc/ParameterSaveStates/latest/total?label=Latest%20version%20downloads)](https://github.com/I5UCC/ParameterSaveStates/releases/latest)
-
-<a href='https://ko-fi.com/i5ucc' target='_blank'><img width="auto" height="35" alt="support_me_on_kofi_blue" src="https://github.com/user-attachments/assets/d641cbd2-3eeb-4c98-85ac-05d217c4a436" /></a>
+[![Github All Releases](https://img.shields.io/github/downloads/unsignedcat/ParameterSaveStates/total.svg)](https://github.com/unsignedcat/ParameterSaveStates/releases/latest) 
+[![GitHub release (latest by date)](https://img.shields.io/github/downloads/unsignedcat/ParameterSaveStates/latest/total?label=Latest%20version%20downloads)](https://github.com/unsignedcat/ParameterSaveStates/releases/latest)
 
 SteamVR Dashboard Application, which lets you create/apply parameter profiles per avatar in VRChat.
 You can set up e. g. two different outfits and save them as a profile and later apply them again.

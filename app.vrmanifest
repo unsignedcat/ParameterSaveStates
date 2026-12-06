@@ -2,7 +2,7 @@
 	"source": "builtin",
 	"applications": [
 		{
-			"app_key": "i5ucc.parametersavestates",
+			"app_key": "unsignedcat.parametersavestates",
 			"launch_type": "binary",
 			"binary_path_windows": "./ParameterSaveStates.exe",
 			"is_dashboard_overlay": true,
